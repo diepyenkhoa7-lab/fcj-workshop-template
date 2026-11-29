@@ -1,125 +1,73 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-08
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch “AWS FOR SOFTWARE & FINANCIAL SERVICES COMPANIES DAY”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Thông Tin Sự Kiện
+
+- **Thời gian:** Ngày 08 tháng 10 năm 2026
+- **Địa điểm:** 88 Đồng Khởi, Sài Gòn, TP. Hồ Chí Minh
+- **Vai trò:** Người tham dự
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
-
-### Danh Sách Diễn Giả
-
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- Cập nhật các giải pháp điện toán đám mây chuyên sâu của AWS dành cho công ty phần mềm (ISV) và tổ chức tài chính - ngân hàng (FSI).
+- Chia sẻ kinh nghiệm hiện đại hóa hạ tầng, nâng cao độ sẵn sàng (High Availability) và đáp ứng các tiêu chuẩn bảo mật, tuân thủ khắt khe.
+- Giới thiệu xu hướng ứng dụng dữ liệu lớn (Data Analytics) và Generative AI nhằm tối ưu vận hành và trải nghiệm khách hàng trong ngành phần mềm & tài chính.
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Hiện Đại Hóa Ứng Dụng Cho Doanh Nghiệp Phần Mềm (ISV)
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Chuyển dịch từ mô hình nguyên khối (Monolithic) sang **Microservices** và **SaaS đa khách hàng (Multi-tenant SaaS)** để mở rộng quy mô nhanh chóng.
+- Tối ưu hóa quy trình phát triển và phát hành sản phẩm liên tục (CI/CD) kết hợp quản lý chi phí hiệu quả trên từng khách hàng.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Bảo Mật, Tuân Thủ & Độ Tin Cậy Trong Ngành Tài Chính (FSI)
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Security by Design:** Áp dụng bảo mật nhiều lớp (IAM, KMS, WAF, Shield, Secrets Manager) ngay từ khâu thiết kế kiến trúc.
+- **Compliance & Governance:** Kiểm soát và kiểm toán toàn bộ hoạt động hệ thống bằng AWS CloudTrail và AWS Config để đáp ứng quy định ngành tài chính.
+- **Resilience:** Thiết kế kiến trúc Multi-AZ / Multi-Region nhằm đảm bảo hệ thống giao dịch hoạt động liên tục, giảm thiểu downtime.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Ứng Dụng Dữ Liệu & Generative AI Trong Thực Tế
 
-#### Domain-Driven Design (DDD)
-
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- Xây dựng nền tảng dữ liệu tập trung giúp phân tích hành vi khách hàng, phát hiện gian lận (Fraud Detection) theo thời gian thực.
+- Ứng dụng Generative AI để tự động hóa xử lý tài liệu, hỗ trợ chăm sóc khách hàng và tăng năng suất cho đội ngũ kỹ sư phần mềm.
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
+#### Tư Duy Kiến Trúc Doanh Nghiệp
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- **Security & Compliance là ưu tiên hàng đầu:** Đặc biệt với lĩnh vực tài chính, bảo mật không phải bước làm sau mà phải gắn liền từ đầu.
+- **Cân bằng giữa Hiệu năng và Chi phí:** Hiểu cách các doanh nghiệp lớn sử dụng AWS Well-Architected Framework để tối ưu chi phí vận hành mà vẫn giữ hiệu năng cao.
 
-#### Kiến Trúc Kỹ Thuật
+#### Góc Nhìn Thực Tế Về Thị Trường
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- Nắm bắt được các bài toán thực tế mà các công ty phần mềm và ngân hàng tại Việt Nam đang giải quyết khi lên Cloud.
+- Thấy rõ giá trị của việc kết hợp nền tảng Cloud vững chắc với dữ liệu và AI để tạo lợi thế cạnh tranh.
 
 ### Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Áp dụng tư duy bảo mật sớm:** Luôn rà soát quyền IAM (Least Privilege), mã hóa dữ liệu và tách biệt Public/Private Subnet trong mọi bài lab và dự án.
+- **Tối ưu kiến trúc web:** Áp dụng các nguyên tắc về khả năng chịu tải (Load Balancing, Auto Scaling) và giám sát (CloudWatch) vào đồ án thực tập.
+- **Định hướng học tập:** Tập trung trau dồi thêm kiến thức về Cloud Security, kiến trúc SaaS và tối ưu chi phí trên AWS.
 
-### Trải nghiệm trong event
+### Trải Nghiệm Trong Event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Tham dự sự kiện **“AWS FOR SOFTWARE & FINANCIAL SERVICES COMPANIES DAY”** là một trải nghiệm chuyên nghiệp và mở mang tầm mắt, giúp mình tiếp cận trực tiếp với các bài toán quy mô doanh nghiệp thực thụ.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+#### Học hỏi từ các chuyên gia đầu ngành
+- Các phiên chia sẻ mang tính thực chiến cao, giúp mình kết nối những kiến thức lý thuyết đã học trong chương trình FCAJ với cách doanh nghiệp áp dụng ngoài thực tế.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+#### Kết nối và mở rộng góc nhìn
+- Được gặp gỡ, giao lưu với các anh chị kỹ sư, chuyên gia giải pháp và nhiều bạn bè mới cùng định hướng phát triển trong lĩnh vực Cloud.
+- Không gian tổ chức chuyên nghiệp, nhiều hoạt động tương tác thú vị và những phần quà đáng nhớ.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+- *![alt text](image.png)*
+
+> Tổng thể, sự kiện giúp mình hiểu rõ hơn về tiêu chuẩn vận hành hệ thống phần mềm và tài chính trên AWS, đồng thời củng cố thêm niềm tin và định hướng theo đuổi con đường Cloud Engineer.

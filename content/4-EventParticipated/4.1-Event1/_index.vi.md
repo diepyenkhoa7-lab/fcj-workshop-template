@@ -1,125 +1,78 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch “Buổi Talkshow về AI Agent”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Thông Tin Sự Kiện
+
+- **Thời gian:** 26 tháng 09 năm 2026
+- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
+- **Vai trò:** Người tham dự
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
-
-### Danh Sách Diễn Giả
-
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- Giới thiệu tổng quan về xu hướng **AI Agent** và sự chuyển dịch từ Chatbot truyền thống sang hệ thống AI có khả năng tự hành.
+- Chia sẻ kiến trúc thiết kế, cách tích hợp công cụ (Tools/Function Calling) và bộ nhớ (Memory) cho AI Agent.
+- Hướng dẫn cách ứng dụng các dịch vụ AWS (như Amazon Bedrock) để xây dựng và triển khai AI Agent vào bài toán thực tế.
+- Tạo không gian giao lưu, kết nối giữa các bạn thực tập sinh FCAJ với các anh chị mentor và chuyên gia trong ngành.
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Từ Chatbot truyền thống đến AI Agent
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **Chatbot truyền thống:** Chỉ phản hồi dựa trên prompt tĩnh, không tự lập kế hoạch hay tương tác trực tiếp với hệ thống bên ngoài.
+- **AI Agent:** Có khả năng suy luận (Reasoning), tự chia nhỏ mục tiêu thành từng bước, gọi API/công cụ bên ngoài để thực thi tác vụ và tự đánh giá kết quả.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Kiến Trúc Cốt Lõi Của Một AI Agent
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+Một AI Agent hoàn chỉnh vận hành dựa trên 4 thành phần chính:
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- **LLM Core (Bộ não):** Đóng vai trò suy luận, lập kế hoạch và ra quyết định.
+- **Planning (Lập kế hoạch):** Chia nhỏ yêu cầu phức tạp thành chuỗi hành động cụ thể (Chain-of-Thought, ReAct).
+- **Memory (Bộ nhớ):** Lưu trữ ngữ cảnh hội thoại ngắn hạn và tri thức dài hạn (kết hợp Vector Database / RAG).
+- **Tools (Công cụ):** Khả năng gọi API, truy vấn cơ sở dữ liệu hoặc thực thi mã nguồn để hoàn thành công việc.
 
-#### Domain-Driven Design (DDD)
+#### Triển Khai AI Agent Trên Nền Tảng AWS
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Amazon Bedrock & Agents for Amazon Bedrock:** Giúp xây dựng nhanh AI Agent kết nối trực tiếp với Knowledge Bases và AWS Lambda.
+- **Kiểm soát và Bảo mật (Guardrails):** Thiết lập ranh giới an toàn, ngăn chặn ảo giác (Hallucination) và bảo vệ dữ liệu nhạy cảm.
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
+#### Tư Duy Thiết Kế Hệ Thống AI
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- **Problem-first approach:** Không chạy theo công nghệ mà cần xác định rõ tác vụ nào thực sự cần AI Agent tự hành, tác vụ nào chỉ cần workflow cố định.
+- **Human-in-the-loop:** Với các hành động nhạy cảm, luôn cần cơ chế xác nhận từ con người trước khi Agent thực thi.
 
 #### Kiến Trúc Kỹ Thuật
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- Hiểu rõ cơ chế hoạt động của **RAG (Retrieval-Augmented Generation)** kết hợp với **Function Calling**.
+- Biết cách phân rã bài toán thành các Agent chuyên biệt (Multi-Agent System) để tăng độ chính xác và dễ bảo trì.
 
 ### Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Tích hợp AI vào dự án thực tế:** Nghiên cứu ứng dụng AI gợi ý thông minh và tự động hóa quy trình chăm sóc người dùng trong các ứng dụng web.
+- **Thử nghiệm Amazon Bedrock:** Tìm hiểu cách gọi API Foundation Models và kết nối với AWS Lambda trong các bài lab sắp tới.
+- **Thiết kế Prompt & Guardrails:** Áp dụng kỹ thuật viết prompt có cấu trúc để kiểm soát đầu ra ổn định hơn.
 
-### Trải nghiệm trong event
+### Trải Nghiệm Trong Event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Tham gia **“Buổi Talkshow về AI Agent”** tại văn phòng AWS (tầng 26 Bitexco) là một trải nghiệm vô cùng đáng nhớ, giúp mình mở rộng góc nhìn về cách trí tuệ nhân tạo đang thay đổi quy trình phát triển phần mềm hiện đại.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+#### Học hỏi từ các diễn giả và mentor
+- Các anh chị diễn giả chia sẻ kiến thức rất gần gũi, dễ hiểu và gắn liền với các ví dụ thực tế đang triển khai tại doanh nghiệp.
+- Phần Q&A sôi nổi giúp giải đáp nhiều thắc mắc về giới hạn của AI Agent và cách tối ưu chi phí token khi vận hành.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+#### Kết nối và giao lưu
+- Có cơ hội làm quen với nhiều bạn thực tập sinh mới cùng đam mê Cloud & AI, cũng như được các anh chị dẫn dắt định hướng thêm về lộ trình nghề nghiệp.
+- Không khí buổi talkshow rất năng động, cởi mở và nhận được những phần quà lưu niệm ý nghĩa từ chương trình.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+- *![alt text](image.png)*
+
+> Tổng thể, buổi talkshow không chỉ mang lại kiến thức mới mẻ về AI Agent mà còn truyền thêm động lực để mình chủ động nghiên cứu và ứng dụng AI kết hợp với AWS vào các dự án thực tế.
