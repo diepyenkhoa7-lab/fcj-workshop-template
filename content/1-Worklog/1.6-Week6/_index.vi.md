@@ -1,58 +1,29 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Thành thạo đóng gói ứng dụng bằng Docker (Dockerfile, Docker Compose).
+- Biết cách lưu trữ Docker Image trên Amazon ECR và triển khai container lên Amazon ECS (Fargate).
+- Nắm được khái niệm cơ bản về điều phối container với Amazon EKS.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Ôn tập Docker: <br>&emsp; + Image, Container, Volume, Network <br>&emsp; + Viết Dockerfile tối ưu (Multi-stage build) | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - **Thực hành:** Đóng gói ứng dụng web Frontend/Backend thành Docker Image và chạy kiểm thử cục bộ bằng Docker Compose | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Tìm hiểu Amazon Elastic Container Registry (ECR) <br> - **Thực hành:** Tạo ECR Repository, đăng nhập qua AWS CLI và đẩy (push) Docker Image lên ECR | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu Amazon ECS (Cluster, Task Definition, Service, EC2 vs Fargate) <br> - **Thực hành:** Triển khai ứng dụng từ ECR lên ECS Fargate kết hợp Application Load Balancer | 29/10/2026 | 29/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Tìm hiểu tổng quan về Kubernetes và Amazon EKS <br> - Xử lý lỗi thường gặp khi chạy Docker Desktop và kiểm tra log container trên CloudWatch | 30/10/2026 | 30/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Viết được Dockerfile chuẩn, đóng gói và chạy ứng dụng ổn định trên môi trường Docker cục bộ.
+- Đẩy thành công Docker Image lên Amazon ECR thông qua xác thực AWS CLI.
+- Triển khai thành công ứng dụng dạng container lên Amazon ECS Fargate mà không cần quản lý máy chủ EC2 bên dưới.
+- Phân biệt được khi nào nên dùng ECS Fargate và khi nào cần đến Amazon EKS.

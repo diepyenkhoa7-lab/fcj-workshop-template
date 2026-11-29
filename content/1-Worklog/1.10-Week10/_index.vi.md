@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 10:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hoàn thiện triển khai dự án thực tập tổng hợp các kiến thức AWS đã học.
+- Kiểm thử toàn diện hệ thống, tối ưu hiệu năng và dọn dẹp các tài nguyên thử nghiệm.
+- Hoàn tất báo cáo thực tập song ngữ (Worklog 10 tuần) và xuất bản lên GitHub Pages.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Rà soát kiến trúc tổng thể dự án thực tập <br> - Hoàn thiện vẽ sơ đồ kiến trúc hệ thống (Draw.io) theo chuẩn icon AWS | 23/11/2026 | 23/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Kiểm thử tích hợp toàn bộ luồng hoạt động của ứng dụng trên môi trường AWS <br> - Ghi nhận kết quả đo lường hiệu năng và chi phí dự kiến | 24/11/2026 | 24/11/2026 | |
+| 4 | - Tổng hợp, biên soạn báo cáo Worklog 10 tuần song ngữ (Việt - Anh) theo cấu trúc Hugo template của FCAJ | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Cấu hình Git, Hugo (`config.toml`) và GitHub Actions để triển khai trang báo cáo lên GitHub Pages <br> - Kiểm tra giao diện, font chữ và các đường dẫn trên web | 26/11/2026 | 26/11/2026 | |
+| 6 | - Dọn dẹp toàn bộ tài nguyên AWS không còn sử dụng để đảm bảo không phát sinh chi phí <br> - Kiểm tra lần cuối và nộp link báo cáo thực tập hoàn chỉnh | 27/11/2026 | 27/11/2026 | |
 
 ### Kết quả đạt được tuần 10:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hoàn thành trọn vẹn chương trình thực tập 10 tuần tại First Cloud AI Journey (FCAJ).
+- Tổng hợp và xuất bản thành công toàn bộ Worklog 10 tuần song ngữ lên GitHub Pages với giao diện chuẩn của chương trình.
+- Rèn luyện được kỹ năng xử lý sự cố thực tế với AWS, Docker, Git và tự động hóa triển khai qua GitHub Actions.
+- Kiểm soát tốt chi phí và dọn dẹp sạch sẽ tài nguyên sau khi kết thúc quá trình thực tập.

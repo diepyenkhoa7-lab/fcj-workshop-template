@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+date: 2026-11-16
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nâng cao kiến thức bảo mật đám mây (Mô hình chia sẻ trách nhiệm, mã hóa dữ liệu, bảo vệ ứng dụng web).
+- Biết cách theo dõi lịch sử thao tác hệ thống và kiểm toán với AWS CloudTrail.
+- Hiểu 6 trụ cột của AWS Well-Architected Framework và các chiến lược tối ưu chi phí.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu AWS Shared Responsibility Model <br> - Tìm hiểu dịch vụ mã hóa & quản lý bí mật: AWS KMS và AWS Secrets Manager | 16/11/2026 | 16/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu bảo vệ lớp mạng & ứng dụng: AWS WAF, AWS Shield và AWS Certificate Manager (ACM) <br> - **Thực hành:** Lưu trữ thông tin kết nối Database an toàn trong Secrets Manager | 17/11/2026 | 17/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Tìm hiểu quản trị và kiểm toán: AWS CloudTrail và AWS Config <br> - **Thực hành:** Tra cứu lịch sử sự kiện API (Event History) trên CloudTrail | 18/11/2026 | 18/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu 6 trụ cột của AWS Well-Architected Framework: <br>&emsp; + Operational Excellence, Security, Reliability <br>&emsp; + Performance Efficiency, Cost Optimization, Sustainability | 19/11/2026 | 19/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Tìm hiểu AWS Cost Explorer, Trusted Advisor và rà soát toàn bộ tài nguyên đang chạy trên tài khoản AWS | 20/11/2026 | 20/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ ranh giới trách nhiệm bảo mật giữa AWS và khách hàng theo Shared Responsibility Model.
+- Biết cách bảo vệ thông tin nhạy cảm bằng KMS và Secrets Manager thay vì lưu cứng (hardcode) trong mã nguồn.
+- Sử dụng được CloudTrail để truy vết mọi thao tác thay đổi tài nguyên trong tài khoản AWS.
+- Nắm vững 6 trụ cột của AWS Well-Architected Framework để áp dụng vào việc thiết kế kiến trúc đồ án cuối khóa.

@@ -1,57 +1,29 @@
 ---
 title: "Week 10 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 10 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Finalize the internship project integrating all AWS knowledge acquired over the program.
+- Perform end-to-end system testing, optimize performance, and clean up test resources.
+- Complete the bilingual internship report (10-week Worklog) and publish it to GitHub Pages.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Review the overall architecture of the internship project <br> - Complete system architecture diagrams (Draw.io) using official AWS icons | 23/11/2026 | 23/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Conduct end-to-end integration testing of the application on AWS <br> - Document performance benchmarks and estimated operating costs | 24/11/2026 | 24/11/2026 | |
+| 4 | - Compile and write the bilingual 10-week Worklog report (Vietnamese - English) following the FCAJ Hugo template | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Configure Git, Hugo (`config.toml`), and GitHub Actions to deploy the report site to GitHub Pages <br> - Verify UI layout, fonts, and links across the live website | 26/11/2026 | 26/11/2026 | |
+| 6 | - Clean up all unused AWS resources to prevent ongoing charges <br> - Perform final review and submit the completed internship report URL | 27/11/2026 | 27/11/2026 | |
 
 ### Week 10 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Successfully completed the 10-week internship program at First Cloud AI Journey (FCAJ).
+- Compiled and published the complete bilingual 10-week Worklog to GitHub Pages with the official program layout.
+- Strengthened hands-on troubleshooting skills with AWS, Docker, Git, and automated deployment via GitHub Actions.
+- Maintained strict cost control and ensured all temporary cloud resources were properly terminated.
